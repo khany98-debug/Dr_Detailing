@@ -21,22 +21,22 @@ const steps = [
 
 export function ProcessTimeline() {
   return (
-    <ol className="mt-16 grid border-t border-white/12 md:grid-cols-2 xl:grid-cols-4">
+    <ol className="mt-16 grid border-t border-[rgba(121,92,47,.32)] md:grid-cols-2 xl:grid-cols-4">
       {steps.map((step, index) => (
         <Reveal
           as="li"
           key={step.title}
           delay={index * 0.06}
-          className="relative border-b border-white/12 py-9 pr-8 md:border-r md:pl-8 md:first:pl-0 xl:border-b-0"
+          className="relative border-b border-[rgba(121,92,47,.26)] py-9 pr-8 md:border-r md:pl-8 md:first:pl-0 xl:border-b-0"
         >
-          <span className="absolute top-[-4px] left-0 size-2 rounded-full bg-white md:left-8 md:first:left-0" />
-          <span className="text-[0.62rem] font-bold tracking-[0.16em] text-white/55 uppercase">
+          <span className="absolute top-[-5px] left-0 size-2.5 rounded-full bg-[var(--gold-bright)] shadow-[0_0_0_5px_rgba(121,92,47,.1)] md:left-8 md:first:left-0" />
+          <span className="text-[0.66rem] font-bold tracking-[0.16em] text-[var(--gold-bright)] uppercase">
             0{index + 1}
           </span>
           <h3 className="font-display mt-12 text-4xl font-medium tracking-[-0.045em]">
             {step.title}
           </h3>
-          <p className="mt-5 text-sm leading-7 text-white/50">{step.description}</p>
+          <p className="text-readable mt-5 text-sm leading-7">{step.description}</p>
         </Reveal>
       ))}
     </ol>

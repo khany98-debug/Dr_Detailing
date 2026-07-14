@@ -37,12 +37,12 @@ export default function ContactPage() {
             <h2 className="font-display mt-8 text-[clamp(3rem,5.5vw,5.7rem)] leading-[0.9] font-medium tracking-[-0.055em]">
               The right quote starts with context.
             </h2>
-            <p className="mt-7 text-sm leading-7 text-white/50">
+            <p className="text-readable mt-7 text-sm leading-7">
               Every vehicle and finish is different. Send the details that matter, and
               DR Detailing can confirm the suitable service, scope and quote.
             </p>
-            <div className="mt-10 grid gap-3 border-t border-white/12 pt-7">
-              <div className="flex items-center gap-3 text-sm text-white/58">
+            <div className="mt-10 grid gap-3 border-t border-[rgba(201,168,102,.2)] pt-7">
+              <div className="flex items-center gap-3 text-sm text-white/72">
                 <MapPin className="size-4" />
                 Mobile service in Stoke-on-Trent
               </div>
@@ -50,24 +50,24 @@ export default function ContactPage() {
                 href={siteConfig.instagram}
                 target="_blank"
                 rel="noreferrer"
-                className="group flex items-center justify-between rounded-[0.35rem] border border-white/12 p-4 text-sm transition-colors hover:border-white/30"
+                className="group flex items-center justify-between rounded-[0.4rem] border border-[rgba(201,168,102,.2)] p-4 text-sm transition-colors hover:border-[var(--gold-bright)]"
               >
                 <span className="flex items-center gap-3">
                   <Camera className="size-4" />
                   @dr_detailing__
                 </span>
-                <ExternalLink className="size-4 text-white/58 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                <ExternalLink className="size-4 text-[var(--gold-bright)] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </Link>
             </div>
           </Reveal>
 
-          <Reveal delay={0.08} className="rounded-[0.4rem] border border-white/12 bg-[#0b0e10] p-6 md:p-10">
+          <Reveal delay={0.08} className="premium-surface rounded-[0.5rem] border border-[rgba(201,168,102,.2)] p-6 md:p-10">
             <QuoteForm />
           </Reveal>
         </div>
       </section>
 
-      <section className="section-pad border-t border-white/10 bg-[#0a0d0f]">
+      <section className="premium-surface section-pad border-t border-[rgba(201,168,102,.18)]">
         <div className="site-shell grid gap-14 lg:grid-cols-[0.72fr_1.28fr] lg:gap-24">
           <Reveal>
             <SectionHeading

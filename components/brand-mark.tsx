@@ -15,7 +15,7 @@ export function BrandMark({ compact = false, className }: BrandMarkProps) {
       aria-label="DR Detailing home"
       className={cn("group inline-flex items-center gap-3", className)}
     >
-      <span className="relative size-10 overflow-hidden rounded-full border border-white/15 bg-[#2b2724] md:size-11">
+      <span className="relative size-10 overflow-hidden rounded-full border border-[rgba(225,195,126,.42)] bg-[#2b2724] shadow-[0_0_22px_rgba(201,168,102,.1)] md:size-11">
         <Image
           src="/media/brand/dr-detailing-avatar.jpg"
           alt=""
@@ -30,7 +30,7 @@ export function BrandMark({ compact = false, className }: BrandMarkProps) {
           <span className="font-display block text-[0.96rem] font-semibold tracking-[-0.025em]">
             DR DETAILING
           </span>
-          <span className="mt-1 block text-[0.58rem] font-semibold tracking-[0.18em] text-white/60 uppercase">
+          <span className="mt-1 block text-[0.58rem] font-semibold tracking-[0.18em] text-[var(--gold-bright)] uppercase">
             Mobile atelier
           </span>
         </span>

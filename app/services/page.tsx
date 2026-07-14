@@ -41,31 +41,31 @@ export default function ServicesPage() {
             />
           </Reveal>
 
-          <div className="mt-16 border-t border-white/12">
+          <div className="mt-16 border-t border-[rgba(201,168,102,.2)]">
             {services.map((service, index) => (
-              <Reveal key={service.slug} className="border-b border-white/12">
+              <Reveal key={service.slug} className="border-b border-[rgba(201,168,102,.18)]">
                 <Link
                   href={`/services/${service.slug}`}
                   className="group grid gap-8 py-10 lg:grid-cols-[5rem_0.8fr_1fr] lg:items-center lg:py-12"
                 >
-                  <span className="text-[0.62rem] font-bold tracking-[0.15em] text-white/55 uppercase">
+                  <span className="text-[0.68rem] font-bold tracking-[0.15em] text-[var(--gold-bright)] uppercase">
                     0{index + 1}
                   </span>
                   <div>
-                    <p className="text-[0.62rem] font-bold tracking-[0.14em] text-white/58 uppercase">
+                    <p className="text-[0.68rem] font-bold tracking-[0.14em] text-[var(--gold-bright)] uppercase">
                       {service.eyebrow}
                     </p>
                     <h2 className="font-display mt-4 text-[clamp(2.5rem,5vw,5rem)] leading-[0.9] font-medium tracking-[-0.05em]">
                       {service.title}
                     </h2>
-                    <p className="mt-5 max-w-lg text-sm leading-7 text-white/52">
+                    <p className="text-readable mt-5 max-w-lg text-sm leading-7">
                       {service.shortDescription}
                     </p>
-                    <span className="mt-7 inline-flex items-center border-b border-white/25 pb-2 text-[0.62rem] font-bold tracking-[0.12em] uppercase transition-colors group-hover:border-white">
+                    <span className="mt-7 inline-flex items-center border-b border-[rgba(225,195,126,.42)] pb-2 text-[0.66rem] font-bold tracking-[0.12em] text-[var(--gold-bright)] uppercase transition-colors group-hover:border-[var(--gold-bright)]">
                       Explore service
                     </span>
                   </div>
-                  <div className="relative aspect-[16/10] overflow-hidden rounded-[0.35rem] bg-[#121619]">
+                  <div className="premium-media-frame relative aspect-[16/10] overflow-hidden rounded-[0.5rem] bg-[#13110d]">
                     <Image
                       src={service.heroImage}
                       alt=""
@@ -81,7 +81,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="section-pad border-y border-white/10 bg-[#0a0d0f]">
+      <section className="premium-surface section-pad border-y border-[rgba(201,168,102,.18)]">
         <div className="site-shell">
           <Reveal className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
             <SectionHeading

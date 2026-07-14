@@ -54,12 +54,12 @@ export default function AboutPage() {
             <h2 className="display-lg mt-8 max-w-[9ch]">The standard travels.</h2>
           </Reveal>
           <Reveal delay={0.08}>
-            <p className="text-xl leading-9 text-white/68 md:text-2xl md:leading-10">
+            <p className="text-xl leading-9 text-white/82 md:text-2xl md:leading-10">
               DR Detailing&apos;s portfolio ranges from daily-driven vehicles to a
               Rolls-Royce Spectre, Lamborghini Urus, Aston Martin and Defender. The
               point is not the badge. It is the same considered approach to the finish.
             </p>
-            <p className="mt-8 max-w-2xl text-base leading-8 text-white/60">
+            <p className="text-readable mt-8 max-w-2xl text-base leading-8">
               Services include mobile valeting, polishing, paint
               enhancement, paint correction, wax, ceramic coatings, maintenance and
               interior deep cleans in Stoke-on-Trent. Every additional detail—price,
@@ -72,9 +72,9 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="border-y border-white/10 bg-[#0a0d0f]">
+      <section className="premium-surface border-y border-[rgba(201,168,102,.18)]">
         <div className="site-shell grid lg:grid-cols-[1.15fr_0.85fr]">
-          <Reveal className="relative min-h-[42rem] overflow-hidden border-x border-white/10">
+          <Reveal className="relative min-h-[42rem] overflow-hidden border-x border-[rgba(201,168,102,.18)]">
             <Image
               src="/media/gallery/rolls-spectre-rear.jpg"
               alt="Black Rolls-Royce Spectre with a reflective finish"
@@ -89,7 +89,7 @@ export default function AboutPage() {
               <h2 className="font-display mt-8 text-[clamp(3rem,6vw,6rem)] leading-[0.9] font-medium tracking-[-0.055em]">
                 Let the finish do the talking.
               </h2>
-              <p className="mt-8 text-base leading-8 text-white/60">
+              <p className="text-readable mt-8 text-base leading-8">
                 Proof comes from the work itself: real vehicles, a source-linked
                 portfolio and a process shaped around the condition of each car.
               </p>
@@ -106,27 +106,27 @@ export default function AboutPage() {
               title="Simple ideas, held to a high standard."
             />
           </Reveal>
-          <div className="mt-16 grid border-t border-white/12 lg:grid-cols-3">
+          <div className="mt-16 grid border-t border-[rgba(201,168,102,.2)] lg:grid-cols-3">
             {principles.map((principle, index) => (
               <Reveal
                 key={principle.number}
                 delay={index * 0.06}
-                className="border-b border-white/12 py-9 pr-8 lg:min-h-80 lg:border-r lg:px-8 lg:first:pl-0"
+                className="border-b border-[rgba(201,168,102,.18)] py-9 pr-8 lg:min-h-80 lg:border-r lg:px-8 lg:first:pl-0"
               >
-                <span className="text-[0.6rem] font-bold tracking-[0.14em] text-white/55">
+                <span className="text-[0.66rem] font-bold tracking-[0.14em] text-[var(--gold-bright)]">
                   {principle.number}
                 </span>
                 <h3 className="font-display mt-16 text-3xl font-medium tracking-[-0.04em]">
                   {principle.title}
                 </h3>
-                <p className="mt-5 text-sm leading-7 text-white/50">{principle.body}</p>
+                <p className="text-readable mt-5 text-sm leading-7">{principle.body}</p>
               </Reveal>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-pad border-y border-white/10 bg-[#0a0d0f]">
+      <section className="premium-surface section-pad border-y border-[rgba(201,168,102,.18)]">
         <div className="site-shell">
           <Reveal>
             <SectionHeading

@@ -9,7 +9,7 @@ import { siteConfig } from "@/content/site";
 type FormState = "idle" | "submitting" | "success" | "error";
 
 const fieldClass =
-  "min-h-13 w-full rounded-[0.35rem] border border-white/14 bg-white/[0.035] px-4 text-sm text-white placeholder:text-white/55 transition-colors focus:border-white/45 focus:outline-none";
+  "min-h-13 w-full rounded-[0.4rem] border border-[rgba(201,168,102,.22)] bg-[rgba(201,168,102,.035)] px-4 text-sm text-white placeholder:text-white/65 transition-colors focus:border-[var(--gold-bright)] focus:bg-[rgba(201,168,102,.06)] focus:outline-none";
 
 export function QuoteForm() {
   const [state, setState] = useState<FormState>("idle");
@@ -85,15 +85,15 @@ export function QuoteForm() {
         </Field>
         <Field label="Service" htmlFor="service">
           <select id="service" name="service" required defaultValue="" className={fieldClass}>
-            <option value="" disabled className="bg-[#0d1113]">
+            <option value="" disabled className="bg-[#100f0c]">
               Select a service
             </option>
-            <option className="bg-[#0d1113]">Mobile detailing</option>
-            <option className="bg-[#0d1113]">Paint correction</option>
-            <option className="bg-[#0d1113]">Ceramic coating</option>
-            <option className="bg-[#0d1113]">Maintenance detail</option>
-            <option className="bg-[#0d1113]">Interior deep clean</option>
-            <option className="bg-[#0d1113]">Not sure yet</option>
+            <option className="bg-[#100f0c]">Mobile detailing</option>
+            <option className="bg-[#100f0c]">Paint correction</option>
+            <option className="bg-[#100f0c]">Ceramic coating</option>
+            <option className="bg-[#100f0c]">Maintenance detail</option>
+            <option className="bg-[#100f0c]">Interior deep clean</option>
+            <option className="bg-[#100f0c]">Not sure yet</option>
           </select>
         </Field>
       </div>
@@ -101,23 +101,16 @@ export function QuoteForm() {
         <Field label="Preferred date" htmlFor="preferredDate">
           <input id="preferredDate" name="preferredDate" type="date" className={fieldClass} />
         </Field>
-        <Field label="Vehicle photos (coming soon)" htmlFor="vehiclePhotos">
-          <label
-            aria-disabled="true"
-            className={`${fieldClass} flex cursor-not-allowed items-center gap-3 text-white/60`}
+        <Field label="Vehicle photos">
+          <Link
+            href={siteConfig.instagram}
+            target="_blank"
+            rel="noreferrer"
+            className={`${fieldClass} flex items-center gap-3 text-white/72 hover:border-[var(--gold-bright)]`}
           >
-            <ImagePlus className="size-4" />
-            <span>Send reference photos through Instagram</span>
-            <input
-              id="vehiclePhotos"
-              name="vehiclePhotos"
-              type="file"
-              accept="image/*"
-              multiple
-              disabled
-              className="sr-only"
-            />
-          </label>
+            <ImagePlus className="size-4 text-[var(--gold-bright)]" />
+            <span>Share reference photos through Instagram</span>
+          </Link>
         </Field>
       </div>
       <Field label="What would you like to achieve?" htmlFor="message">
@@ -133,10 +126,10 @@ export function QuoteForm() {
       />
 
       <div className="flex flex-col gap-4 pt-2 sm:flex-row sm:items-center sm:justify-between">
-        <div className="max-w-md text-xs leading-5 text-white/55">
+        <div className="max-w-md text-xs leading-5 text-white/65">
           <p>
-            Photo uploads are not active in this build. Instagram remains the live
-            booking channel until enquiry delivery is connected for launch.
+            After sending your enquiry, you can share reference photos through
+            Instagram if they help show the vehicle’s condition.
           </p>
           <p className="mt-2">
             By sending an enquiry, you provide these details so DR Detailing can respond to
@@ -150,7 +143,7 @@ export function QuoteForm() {
         <button
           type="submit"
           disabled={state === "submitting"}
-          className="group inline-flex min-h-13 shrink-0 items-center justify-center gap-2 rounded-full bg-white px-6 text-[0.68rem] font-bold tracking-[0.12em] text-black uppercase transition-opacity disabled:cursor-wait disabled:opacity-55"
+          className="gold-button group inline-flex min-h-13 w-full shrink-0 items-center justify-center gap-2 rounded-full px-6 text-[0.68rem] font-bold tracking-[0.12em] uppercase transition-opacity disabled:cursor-wait disabled:opacity-55 sm:w-auto"
         >
           {state === "submitting" ? "Sending…" : "Send enquiry"}
           <ArrowUpRight className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
@@ -187,14 +180,20 @@ function Field({
   children,
 }: {
   label: string;
-  htmlFor: string;
+  htmlFor?: string;
   children: React.ReactNode;
 }) {
   return (
     <div className="grid gap-2">
-      <label htmlFor={htmlFor} className="text-[0.62rem] font-bold tracking-[0.13em] text-white/60 uppercase">
-        {label}
-      </label>
+      {htmlFor ? (
+        <label htmlFor={htmlFor} className="text-[0.64rem] font-bold tracking-[0.13em] text-[var(--gold-bright)] uppercase">
+          {label}
+        </label>
+      ) : (
+        <p className="text-[0.64rem] font-bold tracking-[0.13em] text-[var(--gold-bright)] uppercase">
+          {label}
+        </p>
+      )}
       {children}
     </div>
   );

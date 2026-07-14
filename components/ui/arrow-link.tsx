@@ -19,11 +19,9 @@ export function ArrowLink({
   external = false,
 }: ArrowLinkProps) {
   const styles = {
-    light:
-      "bg-[#f4f5f2] text-[#07090a] hover:bg-white border border-[#f4f5f2]",
-    outline:
-      "border border-white/25 text-white hover:border-white/55 hover:bg-white/5",
-    text: "text-white border-b border-white/25 rounded-none px-0 py-2 hover:border-white",
+    light: "gold-button",
+    outline: "gold-outline",
+    text: "gold-text-link rounded-none px-0 py-2",
   };
 
   return (

@@ -34,7 +34,7 @@ export default function HomePage() {
           <Reveal>
             <span className="eyebrow">The difference is in the preparation</span>
             <h2 className="display-lg mt-8 max-w-[9ch]">Gloss is the result.</h2>
-            <p className="mt-8 max-w-xl text-base leading-8 text-white/55">
+            <p className="text-readable mt-8 max-w-xl text-base leading-8">
               A strong finish starts before the last wipe. DR Detailing brings the
               process to you—cleaning, refining and protecting with the same calm
               attention at every stage.
@@ -43,7 +43,7 @@ export default function HomePage() {
               Why DR Detailing
             </ArrowLink>
           </Reveal>
-          <Reveal delay={0.08} className="relative min-h-[34rem] overflow-hidden rounded-[0.4rem]">
+          <Reveal delay={0.08} className="premium-media-frame relative min-h-[34rem] overflow-hidden rounded-[0.5rem]">
             <Image
               src="/media/gallery/bmw-x6m-grille.jpg"
               alt="Reflections across a freshly detailed blue BMW X6M"
@@ -56,7 +56,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section-pad border-y border-white/10 bg-[#0a0d0f]">
+      <section className="premium-surface section-pad border-y border-[rgba(201,168,102,.18)]">
         <div className="site-shell">
           <Reveal>
             <SectionHeading
@@ -122,9 +122,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="border-y border-white/10 bg-[#0b0e10]">
+      <section className="premium-surface border-y border-[rgba(201,168,102,.18)]">
         <div className="site-shell grid min-h-[44rem] items-stretch lg:grid-cols-2">
-          <Reveal className="relative min-h-[32rem] overflow-hidden border-x border-white/10 lg:min-h-full">
+          <Reveal className="relative min-h-[32rem] overflow-hidden border-x border-[rgba(201,168,102,.18)] lg:min-h-full">
             <Image
               src="/media/gallery/rolls-spectre-process.jpg"
               alt="DR Detailing working on a Rolls-Royce Spectre at the client's location"
@@ -140,7 +140,7 @@ export default function HomePage() {
               <h2 className="font-display mt-8 max-w-[10ch] text-[clamp(3rem,6.5vw,6.5rem)] leading-[0.9] font-medium tracking-[-0.055em]">
                 Without giving up your day.
               </h2>
-              <p className="mt-8 max-w-xl text-base leading-8 text-white/55">
+              <p className="text-readable mt-8 max-w-xl text-base leading-8">
                 The mobile format is part of the service, not a compromise. Share your
                 vehicle and Stoke-on-Trent location, then agree the scope before the
                 appointment.
@@ -153,7 +153,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section-pad">
+      <section className="editorial-light section-pad border-y border-[rgba(121,92,47,.22)]">
         <div className="site-shell">
           <Reveal>
             <SectionHeading
@@ -166,9 +166,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section-pad border-y border-white/10 bg-[#0a0d0f]">
+      <section className="premium-surface section-pad border-y border-[rgba(201,168,102,.18)]">
         <div className="site-shell grid items-center gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-24">
-          <Reveal className="relative aspect-[4/5] overflow-hidden rounded-[0.4rem] lg:aspect-[5/4]">
+          <Reveal className="premium-media-frame relative aspect-[4/5] overflow-hidden rounded-[0.5rem] lg:aspect-[5/4]">
             <Image
               src="/media/gallery/rolls-spectre-rear.jpg"
               alt="Black Rolls-Royce Spectre during a DR Detailing maintenance clean"
@@ -182,7 +182,7 @@ export default function HomePage() {
             <h2 className="font-display mt-8 text-[clamp(3rem,6vw,6rem)] leading-[0.9] font-medium tracking-[-0.055em]">
               Keep the finish consistent.
             </h2>
-            <p className="mt-8 max-w-lg text-base leading-8 text-white/55">
+            <p className="text-readable mt-8 max-w-lg text-base leading-8">
               Maintenance details give vehicles already under regular care the
               attention they need between deeper services. Visits can be arranged at
               intervals of up to four weeks for suitable vehicles.
@@ -206,7 +206,7 @@ export default function HomePage() {
               href="https://www.tiktok.com/@drdetailing_"
               target="_blank"
               rel="noreferrer"
-              className="text-[0.66rem] font-bold tracking-[0.13em] text-white/60 uppercase underline decoration-white/20 underline-offset-8 transition-colors hover:text-white"
+              className="text-[0.68rem] font-bold tracking-[0.13em] text-[var(--gold-bright)] uppercase underline decoration-[rgba(225,195,126,.42)] underline-offset-8 transition-colors hover:text-white"
             >
               Follow on TikTok
             </Link>
@@ -218,7 +218,7 @@ export default function HomePage() {
       </section>
 
       {testimonials.length > 0 && (
-        <section className="section-pad border-t border-white/10">
+        <section className="section-pad border-t border-[rgba(201,168,102,.18)]">
           <div className="site-shell">
             <SectionHeading eyebrow="Client words" title="The standard, confirmed." />
             <div className="mt-14">
@@ -228,7 +228,7 @@ export default function HomePage() {
         </section>
       )}
 
-      <section className="section-pad border-t border-white/10 bg-[#0a0d0f]">
+      <section className="premium-surface section-pad border-t border-[rgba(201,168,102,.18)]">
         <div className="site-shell grid gap-14 lg:grid-cols-[0.72fr_1.28fr] lg:gap-24">
           <Reveal>
             <SectionHeading

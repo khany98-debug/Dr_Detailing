@@ -74,8 +74,8 @@ export function SiteHeader() {
         className={cn(
           "fixed inset-x-0 top-0 z-50 h-[var(--header-height)] border-b transition-[background-color,border-color,backdrop-filter] duration-500",
           scrolled || open
-            ? "border-white/10 bg-[#07090a]/88 backdrop-blur-xl"
-            : "border-transparent bg-transparent",
+            ? "border-[rgba(201,168,102,.18)] bg-[#080806]/92 backdrop-blur-xl"
+            : "border-transparent bg-[linear-gradient(180deg,rgba(8,8,6,.72),rgba(8,8,6,0))]",
         )}
       >
         <div className="site-shell flex h-full items-center justify-between">
@@ -93,14 +93,14 @@ export function SiteHeader() {
                   href={item.href}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "relative py-2 text-[0.68rem] font-semibold tracking-[0.13em] text-white/58 uppercase transition-colors hover:text-white",
+                    "relative py-2 text-[0.68rem] font-semibold tracking-[0.13em] text-white/70 uppercase transition-colors hover:text-[var(--gold-bright)]",
                     active && "text-white",
                   )}
                 >
                   {item.label}
                   <span
                     className={cn(
-                      "absolute inset-x-0 -bottom-0.5 h-px origin-left bg-white transition-transform duration-300",
+                      "absolute inset-x-0 -bottom-0.5 h-px origin-left bg-[var(--gold-bright)] transition-transform duration-300",
                       active ? "scale-x-100" : "scale-x-0",
                     )}
                   />
@@ -112,7 +112,7 @@ export function SiteHeader() {
           <div className="flex items-center gap-3">
             <Link
               href="/contact"
-              className="header-quote-button hidden min-h-11 items-center justify-center rounded-full border border-white bg-white px-5 text-[0.68rem] font-bold tracking-[0.11em] uppercase transition-colors hover:bg-transparent sm:inline-flex"
+              className="gold-button header-quote-button hidden min-h-11 items-center justify-center rounded-full px-5 text-[0.68rem] font-bold tracking-[0.11em] uppercase transition-colors sm:inline-flex"
             >
               Request a quote
             </Link>
@@ -123,7 +123,7 @@ export function SiteHeader() {
               aria-controls="mobile-menu"
               aria-label={open ? "Close navigation" : "Open navigation"}
               onClick={() => setOpen((value) => !value)}
-              className="inline-flex size-11 items-center justify-center rounded-full border border-white/20 text-white transition-colors hover:border-white/45 lg:hidden"
+              className="inline-flex size-11 items-center justify-center rounded-full border border-[rgba(225,195,126,.42)] text-[var(--gold-bright)] transition-colors hover:border-[var(--gold-bright)] lg:hidden"
             >
               {open ? <X className="size-5" /> : <Menu className="size-5" />}
             </button>
@@ -135,13 +135,13 @@ export function SiteHeader() {
         id="mobile-menu"
         aria-hidden={!open}
         className={cn(
-          "fixed inset-0 z-[45] flex bg-[#07090a] pt-[var(--header-height)] transition-[opacity,visibility] duration-400 lg:hidden",
+          "premium-surface fixed inset-0 z-[45] flex overflow-y-auto pt-[var(--header-height)] transition-[opacity,visibility] duration-400 lg:hidden",
           open ? "visible opacity-100" : "invisible opacity-0",
         )}
       >
         <nav
           aria-label="Mobile navigation"
-          className="site-shell flex flex-1 flex-col justify-between border-t border-white/10 py-10"
+          className="site-shell flex min-h-full flex-1 flex-col justify-between border-t border-[rgba(201,168,102,.2)] pt-8 pb-[max(2.5rem,env(safe-area-inset-bottom))]"
         >
           <div className="flex flex-col">
             {siteConfig.navigation.map((item, index) => (
@@ -150,16 +150,16 @@ export function SiteHeader() {
                 href={item.href}
                 onClick={() => setOpen(false)}
                 tabIndex={open ? 0 : -1}
-                className="font-display flex items-center justify-between border-b border-white/10 py-4 text-[clamp(2.2rem,11vw,4rem)] font-medium tracking-[-0.05em]"
+                className="font-display flex items-center justify-between border-b border-[rgba(201,168,102,.18)] py-4 text-[clamp(2.2rem,11vw,4rem)] font-medium tracking-[-0.05em]"
               >
                 <span>{item.label}</span>
-                <span className="font-body text-[0.65rem] tracking-[0.15em] text-white/58">
+                <span className="font-body text-[0.65rem] tracking-[0.15em] text-[var(--gold-bright)]">
                   0{index + 1}
                 </span>
               </Link>
             ))}
           </div>
-          <div className="grid gap-4 border-t border-white/10 pt-7 text-sm text-white/55 sm:grid-cols-2">
+          <div className="grid gap-4 border-t border-[rgba(201,168,102,.18)] pt-7 text-sm text-white/72 sm:grid-cols-2">
             <p>Mobile detailing across Stoke-on-Trent.</p>
             <Link className="sm:text-right" href={siteConfig.instagram} target="_blank">
               Follow @dr_detailing__

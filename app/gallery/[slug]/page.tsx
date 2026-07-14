@@ -58,18 +58,18 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
             </h2>
           </Reveal>
           <Reveal delay={0.08}>
-            <p className="text-xl leading-9 text-white/65 md:text-2xl md:leading-10">
+            <p className="text-xl leading-9 text-white/82 md:text-2xl md:leading-10">
               {study.summary}
             </p>
-            <dl className="mt-10 grid border-t border-white/12 sm:grid-cols-2">
-              <div className="border-b border-white/12 py-6 sm:border-r sm:pr-6">
-                <dt className="text-[0.6rem] font-bold tracking-[0.14em] text-white/55 uppercase">
+            <dl className="mt-10 grid border-t border-[rgba(201,168,102,.2)] sm:grid-cols-2">
+              <div className="border-b border-[rgba(201,168,102,.18)] py-6 sm:border-r sm:pr-6">
+                <dt className="text-[0.66rem] font-bold tracking-[0.14em] text-[var(--gold-bright)] uppercase">
                   Vehicle
                 </dt>
                 <dd className="font-display mt-3 text-2xl tracking-[-0.03em]">{study.vehicle}</dd>
               </div>
-              <div className="border-b border-white/12 py-6 sm:pl-6">
-                <dt className="text-[0.6rem] font-bold tracking-[0.14em] text-white/55 uppercase">
+              <div className="border-b border-[rgba(201,168,102,.18)] py-6 sm:pl-6">
+                <dt className="text-[0.66rem] font-bold tracking-[0.14em] text-[var(--gold-bright)] uppercase">
                   Verified service
                 </dt>
                 <dd className="font-display mt-3 text-2xl tracking-[-0.03em]">{study.service}</dd>
@@ -77,8 +77,8 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
             </dl>
             <ul className="mt-8 grid gap-3">
               {study.outcomes.map((outcome) => (
-                <li key={outcome} className="flex items-center gap-3 text-sm text-white/52">
-                  <span className="size-1 rounded-full bg-white/50" />
+                <li key={outcome} className="text-readable flex items-center gap-3 text-sm">
+                  <span className="size-1.5 rounded-full bg-[var(--gold-bright)]" />
                   {outcome}
                 </li>
               ))}
@@ -87,7 +87,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
               href={study.sourceUrl}
               target="_blank"
               rel="noreferrer"
-              className="mt-9 inline-flex items-center gap-2 border-b border-white/25 pb-2 text-[0.64rem] font-bold tracking-[0.12em] text-white/58 uppercase transition-colors hover:border-white hover:text-white"
+              className="mt-9 inline-flex items-center gap-2 border-b border-[rgba(225,195,126,.42)] pb-2 text-[0.66rem] font-bold tracking-[0.12em] text-[var(--gold-bright)] uppercase transition-colors hover:border-[var(--gold-bright)] hover:text-white"
             >
               View the original post <ExternalLink className="size-3.5" />
             </Link>
@@ -95,7 +95,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
         </div>
       </section>
 
-      <section className="section-pad border-y border-white/10 bg-[#0a0d0f]">
+      <section className="premium-surface section-pad border-y border-[rgba(201,168,102,.18)]">
         <div className="site-shell">
           <Reveal className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
             <SectionHeading eyebrow="The edit" title="Every angle that matters." />

@@ -1,24 +1,24 @@
 const proof = [
-  "Mobile detailing",
-  "Paint refinement",
-  "Ceramic protection",
+  "Mobile service",
   "Stoke-on-Trent",
+  "Real vehicles",
+  "Care up to four weeks",
 ];
 
 export function ProofStrip() {
   return (
-    <div className="border-y border-white/10 bg-[#0a0d0f]">
+    <div className="premium-surface border-y border-[rgba(201,168,102,.18)]">
       <div className="site-shell grid grid-cols-2 md:grid-cols-4">
         {proof.map((item, index) => (
           <div
             key={item}
-            className={`flex min-h-24 items-center py-5 text-[0.64rem] font-bold tracking-[0.14em] text-white/58 uppercase md:min-h-28 md:justify-center ${
-              index % 2 === 1 ? "border-l border-white/10" : ""
-            } ${index > 1 ? "border-t border-white/10 md:border-t-0 md:border-l" : ""} ${
+            className={`flex min-h-24 items-center py-5 text-[0.68rem] font-bold tracking-[0.14em] text-white/72 uppercase md:min-h-28 md:justify-center ${
+              index % 2 === 1 ? "border-l border-[rgba(201,168,102,.16)]" : ""
+            } ${index > 1 ? "border-t border-[rgba(201,168,102,.16)] md:border-t-0 md:border-l" : ""} ${
               index === 1 ? "md:border-l" : ""
             }`}
           >
-            <span className="mr-3 size-1 rounded-full bg-white/50" />
+            <span className="mr-3 size-1.5 rounded-full bg-[var(--gold-bright)] shadow-[0_0_10px_rgba(225,195,126,.45)]" />
             {item}
           </div>
         ))}

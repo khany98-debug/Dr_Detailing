@@ -119,20 +119,20 @@ export default function PrivacyPage() {
       />
 
       <section className="section-pad">
-        <div className="site-shell grid gap-px overflow-hidden border border-white/10 bg-white/10 lg:grid-cols-2">
+        <div className="site-shell grid gap-px overflow-hidden border border-[rgba(201,168,102,.2)] bg-[rgba(201,168,102,.16)] lg:grid-cols-2">
           {sections.map((section) => (
-            <article key={section.title} className="bg-[#0a0d0f] p-7 md:p-10">
+            <article key={section.title} className="premium-surface p-7 md:p-10">
               <h2 className="font-display text-2xl font-medium tracking-[-0.035em]">
                 {section.title}
               </h2>
-              <div className="mt-5 text-sm leading-7 text-white/60">{section.body}</div>
+              <div className="text-readable mt-5 text-sm leading-7">{section.body}</div>
             </article>
           ))}
-          <article className="bg-[#0a0d0f] p-7 md:p-10">
+          <article className="premium-surface p-7 md:p-10">
             <h2 className="font-display text-2xl font-medium tracking-[-0.035em]">
               Last updated
             </h2>
-            <p className="mt-5 text-sm leading-7 text-white/60">14 July 2026</p>
+            <p className="text-readable mt-5 text-sm leading-7">14 July 2026</p>
           </article>
         </div>
       </section>

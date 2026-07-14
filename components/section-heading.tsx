@@ -24,13 +24,13 @@ export function SectionHeading({
       )}
     >
       <span className={cn("eyebrow", align === "center" && "justify-center")}>{eyebrow}</span>
-      <h2 className="font-display mt-7 text-[clamp(2.8rem,6.4vw,6.6rem)] leading-[0.92] font-medium tracking-[-0.055em] text-pretty">
+      <h2 className="font-display mt-7 text-[clamp(2.8rem,6.4vw,6.6rem)] leading-[0.94] font-medium tracking-[-0.048em] text-pretty">
         {title}
       </h2>
       {body && (
         <p
           className={cn(
-            "mt-7 max-w-2xl text-base leading-7 text-white/55 md:text-lg md:leading-8",
+            "text-readable mt-7 max-w-2xl text-base leading-7 md:text-lg md:leading-8",
             align === "center" && "mx-auto",
           )}
         >
