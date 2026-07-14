@@ -1,0 +1,183 @@
+{
+  "version": 2,
+  "lastVerified": "2026-07-14",
+  "permission": "DR Detailing authorised use of its social-media images and videos for this website.",
+  "provenancePolicy": "Serve curated local copies, retain the original source URL, and do not imply a service, result, certification, guarantee or testimonial beyond what the verified source supports.",
+  "todos": [
+    "Replace the temporary profile-image logo with the approved transparent SVG and final icon exports.",
+    "Confirm whether final video exports should retain their original audio at launch.",
+    "Record any photographer or creator credit requested by the business.",
+    "Reapprove alt text if the curated launch selection changes."
+  ],
+  "profiles": {
+    "instagram": "https://www.instagram.com/dr_detailing__/",
+    "tiktok": "https://www.tiktok.com/@drdetailing_",
+    "facebook": "https://www.facebook.com/DrDetailingStoke",
+    "youtube": "https://www.youtube.com/@DrDetailing__",
+    "linktree": "https://linktr.ee/DrDetailingStoke"
+  },
+  "brand": {
+    "logo": {
+      "id": "dr-detailing-avatar",
+      "file": "/media/brand/dr-detailing-avatar.jpg",
+      "sourceUrl": "https://www.instagram.com/dr_detailing__/",
+      "status": "temporary-profile-export",
+      "todo": "Replace with the approved master SVG without changing the DR monogram."
+    },
+    "heroPoster": {
+      "id": "rolls-royce-hero-poster",
+      "file": "/media/hero-rolls-royce.jpg",
+      "sourceUrl": "https://www.tiktok.com/@drdetailing_/video/7641172284048379138",
+      "derivedFrom": "rolls-royce-spectre-video"
+    }
+  },
+  "gallerySets": [
+    {
+      "id": "rolls-royce-spectre-maintenance",
+      "vehicle": "Rolls-Royce Spectre",
+      "service": "Maintenance clean",
+      "sourcePlatform": "instagram",
+      "sourcePostUrl": "https://www.instagram.com/p/DYef775jejy/",
+      "files": [
+        "/media/gallery/rolls-spectre-arrival.jpg",
+        "/media/gallery/rolls-spectre-detail.jpg",
+        "/media/gallery/rolls-spectre-interior.jpg",
+        "/media/gallery/rolls-spectre-process.jpg",
+        "/media/gallery/rolls-spectre-rear.jpg"
+      ]
+    },
+    {
+      "id": "defender-110-deep-clean",
+      "vehicle": "Defender 110",
+      "service": "Deep clean",
+      "sourcePlatform": "instagram",
+      "sourcePostUrl": "https://www.instagram.com/p/DYy9QGNjauf/",
+      "files": [
+        "/media/gallery/defender-cabin.jpg",
+        "/media/gallery/defender-front.jpg",
+        "/media/gallery/defender-rear.jpg",
+        "/media/gallery/defender-side.jpg",
+        "/media/gallery/defender-wheel.jpg"
+      ]
+    },
+    {
+      "id": "aston-martin-maintenance",
+      "vehicle": "Aston Martin",
+      "service": "Maintenance",
+      "sourcePlatform": "instagram",
+      "sourcePostUrl": "https://www.instagram.com/p/C14f4-0okpn/",
+      "files": [
+        "/media/gallery/aston-detail.jpg",
+        "/media/gallery/aston-front-three-quarter.jpg",
+        "/media/gallery/aston-front.jpg",
+        "/media/gallery/aston-rear.jpg",
+        "/media/gallery/aston-side.jpg"
+      ]
+    },
+    {
+      "id": "bmw-x6m-decontamination-wax",
+      "vehicle": "BMW X6M",
+      "service": "Deep clean, decontamination and wax",
+      "sourcePlatform": "instagram",
+      "sourcePostUrl": "https://www.instagram.com/p/DAb1rj-ohhJ/",
+      "files": [
+        "/media/gallery/bmw-x6m-badge.jpg",
+        "/media/gallery/bmw-x6m-front.jpg",
+        "/media/gallery/bmw-x6m-grille.jpg",
+        "/media/gallery/bmw-x6m-interior.jpg",
+        "/media/gallery/bmw-x6m-wheel.jpg"
+      ]
+    },
+    {
+      "id": "audi-rs3-ceramic-coating",
+      "vehicle": "Audi RS3",
+      "service": "Deep clean and ceramic coating",
+      "sourcePlatform": "instagram",
+      "sourcePostUrl": "https://www.instagram.com/p/DESYQSusVi3/",
+      "files": [
+        "/media/gallery/audi-rs3-foam.jpg",
+        "/media/gallery/audi-rs3-front.jpg",
+        "/media/gallery/audi-rs3-interior.jpg",
+        "/media/gallery/audi-rs3-rear.jpg",
+        "/media/gallery/audi-rs3-wheel.jpg"
+      ]
+    },
+    {
+      "id": "lamborghini-urus-clean",
+      "vehicle": "Lamborghini Urus",
+      "service": "Clean",
+      "sourcePlatform": "instagram",
+      "sourcePostUrl": "https://www.instagram.com/p/C2plYaJoFRc/",
+      "files": [
+        "/media/gallery/urus-finish.jpg",
+        "/media/gallery/urus-interior-front.jpg",
+        "/media/gallery/urus-interior-rear.jpg"
+      ]
+    },
+    {
+      "id": "mercedes-g63-maintenance",
+      "vehicle": "Mercedes G63",
+      "service": "Maintenance clean",
+      "sourcePlatform": "instagram",
+      "sourcePostUrl": "https://www.instagram.com/reel/C_k60g_ILB3/",
+      "files": [
+        "/media/gallery/mercedes-g63-finish.jpg"
+      ]
+    },
+    {
+      "id": "bmw-machine-polish-ceramic-coat",
+      "vehicle": "BMW",
+      "service": "Deep clean, machine polish and ceramic coat",
+      "sourcePlatform": "instagram",
+      "sourcePostUrl": "https://www.instagram.com/p/DNHMUfVMPPB/",
+      "files": [
+        "/media/gallery/machine-polish-bmw-01.jpg",
+        "/media/gallery/machine-polish-bmw-02.jpg",
+        "/media/gallery/machine-polish-bmw-03.jpg",
+        "/media/gallery/machine-polish-bmw-04.jpg",
+        "/media/gallery/machine-polish-bmw-05.jpg",
+        "/media/gallery/machine-polish-bmw-06.jpg",
+        "/media/gallery/machine-polish-bmw-07.jpg"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "id": "rolls-royce-spectre-video",
+      "vehicle": "Rolls-Royce Spectre",
+      "file": "/media/video/rolls-royce-spectre.mp4",
+      "heroFile": "/media/video/hero-rolls-royce.mp4",
+      "poster": "/media/social-posters/rolls-royce-spectre.jpg",
+      "sourcePlatform": "tiktok",
+      "sourcePostUrl": "https://www.tiktok.com/@drdetailing_/video/7641172284048379138",
+      "provenanceStatus": "exact-source-post"
+    },
+    {
+      "id": "defender-110-video",
+      "vehicle": "Defender 110",
+      "file": "/media/video/defender-110.mp4",
+      "poster": "/media/social-posters/defender-110.jpg",
+      "sourcePlatform": "tiktok",
+      "sourcePostUrl": "https://www.tiktok.com/@drdetailing_/video/7644122487638330626",
+      "provenanceStatus": "exact-source-post"
+    },
+    {
+      "id": "mercedes-g-wagon-video",
+      "vehicle": "Mercedes G-Wagon",
+      "file": "/media/video/mercedes-g-wagon.mp4",
+      "poster": "/media/social-posters/mercedes-g-wagon.jpg",
+      "sourcePlatform": "tiktok",
+      "sourcePostUrl": "https://www.tiktok.com/@drdetailing_/video/7656751117375720726",
+      "provenanceStatus": "exact-source-post"
+    },
+    {
+      "id": "audi-q8-video",
+      "vehicle": "Audi Q8",
+      "file": "/media/video/audi-q8.mp4",
+      "poster": "/media/social-posters/audi-q8.jpg",
+      "sourcePlatform": "tiktok",
+      "sourcePostUrl": "https://www.tiktok.com/@drdetailing_/video/7661405189231955222",
+      "provenanceStatus": "exact-source-post"
+    }
+  ]
+}

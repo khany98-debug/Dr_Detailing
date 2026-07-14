@@ -1,0 +1,433 @@
+export type GalleryCategory = "restore" | "refine" | "protect" | "maintenance";
+
+export type GalleryItem = {
+  id: string;
+  src: string;
+  alt: string;
+  vehicle: string;
+  service: string;
+  category: GalleryCategory;
+  featured?: boolean;
+  sourceUrl: string;
+};
+
+export type CaseStudy = {
+  slug: string;
+  title: string;
+  vehicle: string;
+  service: string;
+  summary: string;
+  heroImage: string;
+  images: string[];
+  sourceUrl: string;
+  outcomes: string[];
+};
+
+const sources = {
+  rolls: "https://www.instagram.com/p/DYef775jejy/",
+  defender: "https://www.instagram.com/p/DYy9QGNjauf/",
+  aston: "https://www.instagram.com/p/C14f4-0okpn/",
+  x6m: "https://www.instagram.com/p/DAb1rj-ohhJ/",
+  rs3: "https://www.instagram.com/p/DESYQSusVi3/",
+  urus: "https://www.instagram.com/p/C2plYaJoFRc/",
+  g63: "https://www.instagram.com/reel/C_k60g_ILB3/",
+  polishedBmw: "https://www.instagram.com/p/DNHMUfVMPPB/",
+} as const;
+
+export const galleryItems: GalleryItem[] = [
+  {
+    id: "rolls-rear",
+    src: "/media/gallery/rolls-spectre-rear.jpg",
+    alt: "Rear three-quarter view of a black Rolls-Royce Spectre during a DR Detailing maintenance clean.",
+    vehicle: "Rolls-Royce Spectre",
+    service: "Maintenance clean",
+    category: "maintenance",
+    featured: true,
+    sourceUrl: sources.rolls,
+  },
+  {
+    id: "rolls-arrival",
+    src: "/media/gallery/rolls-spectre-arrival.jpg",
+    alt: "Black Rolls-Royce Spectre positioned on a driveway for a mobile maintenance clean.",
+    vehicle: "Rolls-Royce Spectre",
+    service: "Maintenance clean",
+    category: "maintenance",
+    sourceUrl: sources.rolls,
+  },
+  {
+    id: "rolls-interior",
+    src: "/media/gallery/rolls-spectre-interior.jpg",
+    alt: "Clean black and white cabin of a Rolls-Royce Spectre.",
+    vehicle: "Rolls-Royce Spectre",
+    service: "Interior finish",
+    category: "restore",
+    sourceUrl: sources.rolls,
+  },
+  {
+    id: "rolls-detail",
+    src: "/media/gallery/rolls-spectre-detail.jpg",
+    alt: "Close detail of the Rolls-Royce Spectre door sill and interior trim.",
+    vehicle: "Rolls-Royce Spectre",
+    service: "Interior finish",
+    category: "restore",
+    sourceUrl: sources.rolls,
+  },
+  {
+    id: "rolls-process",
+    src: "/media/gallery/rolls-spectre-process.jpg",
+    alt: "DR Detailing specialist working beside a black Rolls-Royce Spectre.",
+    vehicle: "Rolls-Royce Spectre",
+    service: "Mobile maintenance",
+    category: "maintenance",
+    sourceUrl: sources.rolls,
+  },
+  {
+    id: "defender-front",
+    src: "/media/gallery/defender-front.jpg",
+    alt: "Front three-quarter view of a Defender 110 after a deep clean.",
+    vehicle: "Defender 110",
+    service: "Deep clean",
+    category: "restore",
+    featured: true,
+    sourceUrl: sources.defender,
+  },
+  {
+    id: "defender-wheel",
+    src: "/media/gallery/defender-wheel.jpg",
+    alt: "Detailed black wheel and red brake calliper on a Defender 110.",
+    vehicle: "Defender 110",
+    service: "Deep clean",
+    category: "restore",
+    sourceUrl: sources.defender,
+  },
+  {
+    id: "defender-side",
+    src: "/media/gallery/defender-side.jpg",
+    alt: "Clean side panel and wheel finish on a Defender 110.",
+    vehicle: "Defender 110",
+    service: "Deep clean",
+    category: "restore",
+    sourceUrl: sources.defender,
+  },
+  {
+    id: "defender-cabin",
+    src: "/media/gallery/defender-cabin.jpg",
+    alt: "Clean front cabin and dashboard of a Defender 110.",
+    vehicle: "Defender 110",
+    service: "Interior deep clean",
+    category: "restore",
+    sourceUrl: sources.defender,
+  },
+  {
+    id: "defender-rear",
+    src: "/media/gallery/defender-rear.jpg",
+    alt: "Rear view of a black Defender 110 after its mobile deep clean.",
+    vehicle: "Defender 110",
+    service: "Deep clean",
+    category: "restore",
+    sourceUrl: sources.defender,
+  },
+  {
+    id: "aston-three-quarter",
+    src: "/media/gallery/aston-front-three-quarter.jpg",
+    alt: "Red Aston Martin in sunlight following a maintenance detail.",
+    vehicle: "Aston Martin",
+    service: "Maintenance",
+    category: "maintenance",
+    featured: true,
+    sourceUrl: sources.aston,
+  },
+  {
+    id: "aston-front",
+    src: "/media/gallery/aston-front.jpg",
+    alt: "Front view of a red Aston Martin after maintenance care.",
+    vehicle: "Aston Martin",
+    service: "Maintenance",
+    category: "maintenance",
+    sourceUrl: sources.aston,
+  },
+  {
+    id: "aston-side",
+    src: "/media/gallery/aston-side.jpg",
+    alt: "Front side profile of a red Aston Martin with a clean reflective finish.",
+    vehicle: "Aston Martin",
+    service: "Maintenance",
+    category: "maintenance",
+    sourceUrl: sources.aston,
+  },
+  {
+    id: "aston-rear",
+    src: "/media/gallery/aston-rear.jpg",
+    alt: "Rear three-quarter view of a red Aston Martin after maintenance work.",
+    vehicle: "Aston Martin",
+    service: "Maintenance",
+    category: "maintenance",
+    sourceUrl: sources.aston,
+  },
+  {
+    id: "aston-detail",
+    src: "/media/gallery/aston-detail.jpg",
+    alt: "Close view of a red Aston Martin front wheel and paint finish.",
+    vehicle: "Aston Martin",
+    service: "Maintenance",
+    category: "maintenance",
+    sourceUrl: sources.aston,
+  },
+  {
+    id: "x6m-front",
+    src: "/media/gallery/bmw-x6m-front.jpg",
+    alt: "Blue BMW X6M after a deep clean, decontamination and wax.",
+    vehicle: "BMW X6M",
+    service: "Decontamination & wax",
+    category: "protect",
+    featured: true,
+    sourceUrl: sources.x6m,
+  },
+  {
+    id: "x6m-badge",
+    src: "/media/gallery/bmw-x6m-badge.jpg",
+    alt: "Close-up of a clean BMW X6M badge and blue paintwork.",
+    vehicle: "BMW X6M",
+    service: "Decontamination & wax",
+    category: "protect",
+    sourceUrl: sources.x6m,
+  },
+  {
+    id: "x6m-grille",
+    src: "/media/gallery/bmw-x6m-grille.jpg",
+    alt: "Reflective blue BMW X6M bonnet and black grille after waxing.",
+    vehicle: "BMW X6M",
+    service: "Decontamination & wax",
+    category: "protect",
+    sourceUrl: sources.x6m,
+  },
+  {
+    id: "x6m-wheel",
+    src: "/media/gallery/bmw-x6m-wheel.jpg",
+    alt: "Clean BMW X6M wheel and glossy blue bodywork.",
+    vehicle: "BMW X6M",
+    service: "Decontamination & wax",
+    category: "protect",
+    sourceUrl: sources.x6m,
+  },
+  {
+    id: "x6m-interior",
+    src: "/media/gallery/bmw-x6m-interior.jpg",
+    alt: "Clean BMW X6M cabin and driver's area.",
+    vehicle: "BMW X6M",
+    service: "Interior finish",
+    category: "restore",
+    sourceUrl: sources.x6m,
+  },
+  {
+    id: "rs3-front",
+    src: "/media/gallery/audi-rs3-front.jpg",
+    alt: "Blue Audi RS3 after a deep clean and ceramic-coating application.",
+    vehicle: "Audi RS3",
+    service: "Ceramic coating",
+    category: "protect",
+    featured: true,
+    sourceUrl: sources.rs3,
+  },
+  {
+    id: "rs3-wheel",
+    src: "/media/gallery/audi-rs3-wheel.jpg",
+    alt: "Blue Audi RS3 rear quarter and wheel after ceramic protection.",
+    vehicle: "Audi RS3",
+    service: "Ceramic coating",
+    category: "protect",
+    sourceUrl: sources.rs3,
+  },
+  {
+    id: "rs3-interior",
+    src: "/media/gallery/audi-rs3-interior.jpg",
+    alt: "Detailed Audi RS3 steering wheel and cabin.",
+    vehicle: "Audi RS3",
+    service: "Interior finish",
+    category: "restore",
+    sourceUrl: sources.rs3,
+  },
+  {
+    id: "rs3-rear",
+    src: "/media/gallery/audi-rs3-rear.jpg",
+    alt: "Rear view of a blue Audi RS3 after detailing and coating.",
+    vehicle: "Audi RS3",
+    service: "Ceramic coating",
+    category: "protect",
+    sourceUrl: sources.rs3,
+  },
+  {
+    id: "rs3-foam",
+    src: "/media/gallery/audi-rs3-foam.jpg",
+    alt: "Audi RS3 under foam during the preparation stage.",
+    vehicle: "Audi RS3",
+    service: "Coating preparation",
+    category: "protect",
+    sourceUrl: sources.rs3,
+  },
+  {
+    id: "urus-finish",
+    src: "/media/gallery/urus-finish.jpg",
+    alt: "Purple Lamborghini Urus after a DR Detailing clean.",
+    vehicle: "Lamborghini Urus",
+    service: "Clean",
+    category: "maintenance",
+    featured: true,
+    sourceUrl: sources.urus,
+  },
+  {
+    id: "urus-front-cabin",
+    src: "/media/gallery/urus-interior-front.jpg",
+    alt: "Clean front passenger cabin of a purple Lamborghini Urus.",
+    vehicle: "Lamborghini Urus",
+    service: "Interior finish",
+    category: "restore",
+    sourceUrl: sources.urus,
+  },
+  {
+    id: "urus-rear-cabin",
+    src: "/media/gallery/urus-interior-rear.jpg",
+    alt: "Clean rear passenger cabin of a Lamborghini Urus.",
+    vehicle: "Lamborghini Urus",
+    service: "Interior finish",
+    category: "restore",
+    sourceUrl: sources.urus,
+  },
+  {
+    id: "g63-finish",
+    src: "/media/gallery/mercedes-g63-finish.jpg",
+    alt: "Black Mercedes G63 after a maintenance clean.",
+    vehicle: "Mercedes G63",
+    service: "Maintenance clean",
+    category: "maintenance",
+    sourceUrl: sources.g63,
+  },
+  ...[
+    ["01", "Front three-quarter view of a white BMW after a deep clean, machine polish and ceramic coat."],
+    ["04", "Rear three-quarter view of a white BMW after machine polishing and ceramic protection."],
+    ["05", "Refined white BMW bonnet and front grille after machine polishing."],
+    ["07", "Finished rear view of a white BMW after polishing and ceramic protection."],
+  ].map(([number, alt], index) => ({
+    id: `polished-bmw-${number}`,
+    src: `/media/gallery/machine-polish-bmw-${number}.jpg`,
+    alt,
+    vehicle: "BMW",
+    service: "Machine polish & ceramic coat",
+    category: "refine" as GalleryCategory,
+    featured: index === 0,
+    sourceUrl: sources.polishedBmw,
+  })),
+];
+
+export const caseStudies: CaseStudy[] = [
+  {
+    slug: "rolls-royce-spectre-maintenance-clean",
+    title: "A quieter kind of statement",
+    vehicle: "Rolls-Royce Spectre",
+    service: "Maintenance clean",
+    summary:
+      "A mobile maintenance clean documented across exterior, interior and in-progress frames.",
+    heroImage: "/media/gallery/rolls-spectre-rear.jpg",
+    images: [
+      "/media/gallery/rolls-spectre-rear.jpg",
+      "/media/gallery/rolls-spectre-arrival.jpg",
+      "/media/gallery/rolls-spectre-interior.jpg",
+      "/media/gallery/rolls-spectre-detail.jpg",
+      "/media/gallery/rolls-spectre-process.jpg",
+    ],
+    sourceUrl: sources.rolls,
+    outcomes: ["Maintenance clean completed", "Exterior and cabin finish documented"],
+  },
+  {
+    slug: "defender-110-deep-clean",
+    title: "Ready for the road again",
+    vehicle: "Defender 110",
+    service: "Deep clean",
+    summary:
+      "A considered reset spanning the bodywork, wheels and cabin of this Defender 110.",
+    heroImage: "/media/gallery/defender-front.jpg",
+    images: [
+      "/media/gallery/defender-front.jpg",
+      "/media/gallery/defender-wheel.jpg",
+      "/media/gallery/defender-side.jpg",
+      "/media/gallery/defender-cabin.jpg",
+      "/media/gallery/defender-rear.jpg",
+    ],
+    sourceUrl: sources.defender,
+    outcomes: ["Deep clean completed", "Exterior details and cabin finish documented"],
+  },
+  {
+    slug: "bmw-machine-polish-ceramic-coat",
+    title: "Clarity, then protection",
+    vehicle: "BMW",
+    service: "Machine polish & ceramic coat",
+    summary:
+      "A collaborative deep clean, machine polish and ceramic-coating job documented by DR Detailing.",
+    heroImage: "/media/gallery/machine-polish-bmw-01.jpg",
+    images: [
+      "/media/gallery/machine-polish-bmw-01.jpg",
+      "/media/gallery/machine-polish-bmw-04.jpg",
+      "/media/gallery/machine-polish-bmw-05.jpg",
+      "/media/gallery/machine-polish-bmw-07.jpg",
+    ],
+    sourceUrl: sources.polishedBmw,
+    outcomes: ["Deep clean and machine polish completed", "Ceramic coat applied as described"],
+  },
+  {
+    slug: "audi-rs3-ceramic-coating",
+    title: "Prepared to protect",
+    vehicle: "Audi RS3",
+    service: "Deep clean & ceramic coating",
+    summary:
+      "A deep clean and ceramic-coating application documented from preparation through to finish.",
+    heroImage: "/media/gallery/audi-rs3-front.jpg",
+    images: [
+      "/media/gallery/audi-rs3-front.jpg",
+      "/media/gallery/audi-rs3-wheel.jpg",
+      "/media/gallery/audi-rs3-interior.jpg",
+      "/media/gallery/audi-rs3-rear.jpg",
+      "/media/gallery/audi-rs3-foam.jpg",
+    ],
+    sourceUrl: sources.rs3,
+    outcomes: ["Deep clean completed", "Ceramic coating applied as described"],
+  },
+  {
+    slug: "bmw-x6m-decontamination-and-wax",
+    title: "Blue, with more depth",
+    vehicle: "BMW X6M",
+    service: "Deep clean, decontamination & wax",
+    summary:
+      "A deep clean, decontamination and wax captured in tight details across the exterior and cabin.",
+    heroImage: "/media/gallery/bmw-x6m-front.jpg",
+    images: [
+      "/media/gallery/bmw-x6m-front.jpg",
+      "/media/gallery/bmw-x6m-badge.jpg",
+      "/media/gallery/bmw-x6m-grille.jpg",
+      "/media/gallery/bmw-x6m-wheel.jpg",
+      "/media/gallery/bmw-x6m-interior.jpg",
+    ],
+    sourceUrl: sources.x6m,
+    outcomes: ["Deep clean and decontamination completed", "Wax applied as described"],
+  },
+  {
+    slug: "aston-martin-maintenance",
+    title: "Red, reset",
+    vehicle: "Aston Martin",
+    service: "Maintenance",
+    summary: "A maintenance visit documented through a clean set of finished exterior frames.",
+    heroImage: "/media/gallery/aston-front-three-quarter.jpg",
+    images: [
+      "/media/gallery/aston-front-three-quarter.jpg",
+      "/media/gallery/aston-front.jpg",
+      "/media/gallery/aston-side.jpg",
+      "/media/gallery/aston-rear.jpg",
+      "/media/gallery/aston-detail.jpg",
+    ],
+    sourceUrl: sources.aston,
+    outcomes: ["Maintenance work completed", "Finished exterior documented"],
+  },
+];
+
+export function getCaseStudyBySlug(slug: string): CaseStudy | undefined {
+  return caseStudies.find((caseStudy) => caseStudy.slug === slug);
+}
