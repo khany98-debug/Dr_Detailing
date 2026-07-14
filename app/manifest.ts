@@ -7,8 +7,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: "Premium mobile detailing in Stoke-on-Trent.",
     start_url: "/",
     display: "standalone",
-    background_color: "#07090a",
-    theme_color: "#07090a",
+    background_color: "#080806",
+    theme_color: "#080806",
     icons: [
       {
         src: "/media/brand/dr-detailing-avatar.jpg",

@@ -31,7 +31,7 @@ export default function GalleryPage() {
         <div className="site-shell">
           <Reveal className="mb-14 grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
             <SectionHeading eyebrow="Selected work" title="Real cars. Verified services." />
-            <p className="max-w-2xl text-base leading-8 text-white/52 lg:justify-self-end">
+            <p className="text-readable max-w-2xl text-base leading-8 lg:justify-self-end">
               Every vehicle and service label below comes from DR Detailing&apos;s own
               original post, keeping the process and finish connected to the work that
               was documented.
@@ -41,13 +41,13 @@ export default function GalleryPage() {
         </div>
       </section>
 
-      <section className="section-pad border-y border-white/10 bg-[#0a0d0f]">
+      <section className="premium-surface section-pad border-y border-[rgba(201,168,102,.18)]">
         <div className="site-shell">
           <Reveal>
             <SectionHeading
               eyebrow="In motion"
               title="See the process unfold."
-              body="Authorised social-media videos, stripped of platform audio and served locally. Select a film to play it."
+              body="Authorised social-media videos, stripped of platform audio and served locally. Select a film to view it full frame."
             />
           </Reveal>
           <div className="mt-14">

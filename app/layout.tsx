@@ -58,7 +58,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: "dark",
-  themeColor: "#07090a",
+  themeColor: "#080806",
 };
 
 const localBusinessSchema = {

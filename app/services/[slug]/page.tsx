@@ -60,16 +60,16 @@ export default async function ServicePage({ params }: ServicePageProps) {
             </h2>
           </Reveal>
           <Reveal delay={0.08}>
-            <p className="text-xl leading-9 text-white/68 md:text-2xl md:leading-10">
+            <p className="text-xl leading-9 text-white/82 md:text-2xl md:leading-10">
               {service.description}
             </p>
-            <ul className="mt-10 grid gap-0 border-t border-white/12 sm:grid-cols-3">
+            <ul className="mt-10 grid gap-0 border-t border-[rgba(201,168,102,.2)] sm:grid-cols-3">
               {service.outcomes.map((outcome, index) => (
                 <li
                   key={outcome}
-                  className="border-b border-white/12 py-6 pr-5 text-sm leading-6 text-white/52 sm:border-r sm:pl-5 sm:first:pl-0"
+                  className="text-readable border-b border-[rgba(201,168,102,.18)] py-6 pr-5 text-sm leading-6 sm:border-r sm:pl-5 sm:first:pl-0"
                 >
-                  <span className="mb-4 block text-[0.58rem] font-bold tracking-[0.14em] text-white/55">
+                  <span className="mb-4 block text-[0.64rem] font-bold tracking-[0.14em] text-[var(--gold-bright)]">
                     0{index + 1}
                   </span>
                   {outcome}
@@ -80,14 +80,14 @@ export default async function ServicePage({ params }: ServicePageProps) {
         </div>
       </section>
 
-      <section className="section-pad border-y border-white/10 bg-[#0a0d0f]">
+      <section className="premium-surface section-pad border-y border-[rgba(201,168,102,.18)]">
         <div className="site-shell grid gap-16 lg:grid-cols-2 lg:gap-24">
           <Reveal>
             <SectionHeading eyebrow="What it can include" title="A scope agreed before the booking." />
-            <ul className="mt-10 border-t border-white/12">
+            <ul className="mt-10 border-t border-[rgba(201,168,102,.2)]">
               {service.includes.map((item, index) => (
-                <li key={item} className="flex gap-4 border-b border-white/12 py-5 text-sm leading-7 text-white/58">
-                  <span className="text-[0.58rem] text-white/55">0{index + 1}</span>
+                <li key={item} className="text-readable flex gap-4 border-b border-[rgba(201,168,102,.18)] py-5 text-sm leading-7">
+                  <span className="text-[0.64rem] text-[var(--gold-bright)]">0{index + 1}</span>
                   {item}
                 </li>
               ))}
@@ -95,10 +95,10 @@ export default async function ServicePage({ params }: ServicePageProps) {
           </Reveal>
           <Reveal delay={0.08}>
             <SectionHeading eyebrow="Who it is for" title="Choose it for the right reason." />
-            <ul className="mt-10 border-t border-white/12">
+            <ul className="mt-10 border-t border-[rgba(201,168,102,.2)]">
               {service.idealFor.map((item, index) => (
-                <li key={item} className="flex gap-4 border-b border-white/12 py-5 text-sm leading-7 text-white/58">
-                  <span className="text-[0.58rem] text-white/55">0{index + 1}</span>
+                <li key={item} className="text-readable flex gap-4 border-b border-[rgba(201,168,102,.18)] py-5 text-sm leading-7">
+                  <span className="text-[0.64rem] text-[var(--gold-bright)]">0{index + 1}</span>
                   {item}
                 </li>
               ))}
@@ -116,28 +116,28 @@ export default async function ServicePage({ params }: ServicePageProps) {
               body="The detail itself is tailored; the journey stays straightforward."
             />
           </Reveal>
-          <ol className="mt-16 grid gap-px overflow-hidden rounded-[0.4rem] border border-white/10 bg-white/10 md:grid-cols-2 xl:grid-cols-4">
+          <ol className="mt-16 grid gap-px overflow-hidden rounded-[0.5rem] border border-[rgba(201,168,102,.2)] bg-[rgba(201,168,102,.16)] md:grid-cols-2 xl:grid-cols-4">
             {service.process.map((step, index) => (
               <Reveal
                 as="li"
                 key={step.title}
                 delay={index * 0.06}
-                className="min-h-72 bg-[#0b0e10] p-7 md:p-9"
+                className="premium-surface min-h-72 p-7 md:p-9"
               >
-                <span className="text-[0.6rem] font-bold tracking-[0.14em] text-white/55">
+                <span className="text-[0.66rem] font-bold tracking-[0.14em] text-[var(--gold-bright)]">
                   0{index + 1}
                 </span>
                 <h3 className="font-display mt-14 text-3xl font-medium tracking-[-0.04em]">
                   {step.title}
                 </h3>
-                <p className="mt-5 text-sm leading-7 text-white/50">{step.description}</p>
+                <p className="text-readable mt-5 text-sm leading-7">{step.description}</p>
               </Reveal>
             ))}
           </ol>
         </div>
       </section>
 
-      <section className="section-pad border-y border-white/10 bg-[#0a0d0f]">
+      <section className="premium-surface section-pad border-y border-[rgba(201,168,102,.18)]">
         <div className="site-shell">
           <Reveal className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
             <SectionHeading eyebrow="From the portfolio" title="The work, up close." />
@@ -172,26 +172,26 @@ export default async function ServicePage({ params }: ServicePageProps) {
         </div>
       </section>
 
-      <section className="section-pad border-t border-white/10 bg-[#0a0d0f]">
+      <section className="premium-surface section-pad border-t border-[rgba(201,168,102,.18)]">
         <div className="site-shell">
           <Reveal>
             <SectionHeading eyebrow="Related care" title="Build the right combination." />
           </Reveal>
-          <div className="mt-14 grid gap-px overflow-hidden border border-white/10 bg-white/10 md:grid-cols-3">
+          <div className="mt-14 grid gap-px overflow-hidden border border-[rgba(201,168,102,.2)] bg-[rgba(201,168,102,.16)] md:grid-cols-3">
             {related.map((item) => (
               <Link
                 key={item.slug}
                 href={`/services/${item.slug}`}
-                className="group flex min-h-64 flex-col justify-between bg-[#0b0e10] p-7 transition-colors hover:bg-[#111517]"
+                className="group premium-surface flex min-h-64 flex-col justify-between p-7 transition-colors hover:bg-[#17140f]"
               >
-                <span className="text-[0.6rem] font-bold tracking-[0.14em] text-white/55 uppercase">
+                <span className="text-[0.66rem] font-bold tracking-[0.14em] text-[var(--gold-bright)] uppercase">
                   {item.eyebrow}
                 </span>
                 <div>
                   <h3 className="font-display text-3xl font-medium tracking-[-0.04em]">
                     {item.title}
                   </h3>
-                  <p className="mt-4 text-sm leading-6 text-white/60">{item.shortDescription}</p>
+                  <p className="text-readable mt-4 text-sm leading-6">{item.shortDescription}</p>
                 </div>
               </Link>
             ))}
